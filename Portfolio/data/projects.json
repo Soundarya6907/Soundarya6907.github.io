@@ -1,0 +1,14 @@
+[
+  {
+    "title": "My Portfolio",
+    "description": "My first web development portfolio.",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "link": "#"
+  },
+  {
+    "title": "Learning Journal",
+    "description": "My journey of learning full stack development.",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "link": "#"
+  }
+]
