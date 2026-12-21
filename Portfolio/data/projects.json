@@ -1,14 +1,15 @@
+
 [
-  {
-    "title": "My Portfolio",
-    "description": "My first web development portfolio.",
-    "technologies": ["HTML", "CSS", "JavaScript"],
-    "link": "#"
-  },
-  {
-    "title": "Learning Journal",
-    "description": "My journey of learning full stack development.",
-    "technologies": ["HTML", "CSS", "JavaScript"],
-    "link": "#"
-  }
+    {
+        "title": "Full Stack Technology",
+        "description": "My learning journey in full stack development.",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "link": "https://github.com/Soundarya6907/Full-Stack-Technology"
+    },
+    {
+        "title": "My Portfolio",
+        "description": "My personal portfolio website.",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "link": "https://github.com/Soundarya6907/Soundarya6907.github.io"
+    }
 ]
